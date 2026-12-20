@@ -139,3 +139,49 @@ describe("coherent browser scenario", () => {
     ).toThrow();
   });
 });
+
+describe("E1 shortlist study", () => {
+  const jobA = "20000000-0000-4000-8000-000000000004";
+  function loaded(cards: string | null = jobA) {
+    let s = as(initialState(), "operator");
+    s = transition(s, { type: "load_study" });
+    s = transition(s, { type: "study_cards", jobId: cards });
+    return as(s, "employer-brightlabs");
+  }
+  const picks = (s: State) =>
+    s.applications
+      .filter((x) => x.jobId === jobA)
+      .slice(0, 3)
+      .map((x) => ({ applicationId: x.id, reason: "Konkretny efekt wdrożenia." }));
+  it("loads 12 study applications without outcome decisions", () => {
+    const s = loaded();
+    const study = s.applications.filter((x) => x.id.startsWith("e1-application-"));
+    expect(study).toHaveLength(12);
+    expect(study.every((x) => x.stage === "submitted")).toBe(true);
+    expect(JSON.stringify(study)).not.toMatch(/continue|reject/);
+  });
+  it("records exactly three picks with variant and moves stages", () => {
+    const s = loaded();
+    const next = transition(
+      s,
+      { type: "shortlist", jobId: jobA, picks: picks(s) },
+      "2026-12-06T10:00:00.000Z",
+      "list-1",
+    );
+    expect(next.shortlists[0]).toMatchObject({ jobId: jobA, withCards: true });
+    const jobApps = next.applications.filter((x) => x.jobId === jobA);
+    expect(jobApps.filter((x) => x.stage === "interview_invited")).toHaveLength(3);
+    expect(jobApps.filter((x) => x.stage === "reviewed")).toHaveLength(3);
+    expect(stateSchema.parse(next)).toEqual(next);
+    expect(() => transition(next, { type: "shortlist", jobId: jobA, picks: picks(s) })).toThrow();
+  });
+  it("rejects a wrong number of picks and non-operators changing the variant", () => {
+    const s = loaded(null);
+    expect(() =>
+      transition(s, { type: "shortlist", jobId: jobA, picks: picks(s).slice(0, 2) }),
+    ).toThrow();
+    expect(() => transition(s, { type: "study_cards", jobId: jobA })).toThrow();
+    const ok = transition(s, { type: "shortlist", jobId: jobA, picks: picks(s) });
+    expect(ok.shortlists[0].withCards).toBe(false);
+  });
+});

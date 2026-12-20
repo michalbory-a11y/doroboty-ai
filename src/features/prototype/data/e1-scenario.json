@@ -1,0 +1,489 @@
+{
+  "jobs": [
+    {
+      "id": "20000000-0000-4000-8000-0000000000e1",
+      "slug": "ai-implementation-specialist",
+      "companyId": "10000000-0000-4000-8000-000000000001",
+      "title": "AI Implementation Specialist",
+      "summary": "Wdrażaj asystentów AI w zespołach operacyjnych i pilnuj, żeby działały po starcie.",
+      "description": "Warszawa · hybrydowo · umowa o pracę · 11 000–16 000 zł brutto miesięcznie.\n\nW BrightLabs szukamy osoby, która przeprowadzi zespoły operacyjne od pierwszego pilotażu asystenta AI do codziennego używania. Pracujesz z właścicielem procesu i inżynierem integracji.\n\n### Trzy rzeczy, którymi się zajmiesz\n\n1. Wybierzesz z zespołem jeden proces do usprawnienia i opiszesz wyjątki.\n2. Przygotujesz i sprawdzisz konfigurację asystenta na prawdziwych przypadkach.\n3. Zmierzysz efekt po pierwszych tygodniach i ustalisz, kto utrzymuje rozwiązanie.\n\n### Z czym przychodzisz\n\n- Masz za sobą co najmniej jedno wdrożenie narzędzia AI lub automatyzacji w zespole.\n- Umiesz opisać problem osobie technicznej i biznesowej.\n\n*Oferta syntetyczna, przygotowana do testu E1.*",
+      "category": "apply",
+      "function": "operations",
+      "remoteStatus": "hybrid",
+      "locations": [
+        "Warszawa"
+      ],
+      "seniority": "mid",
+      "contract": "employment",
+      "salaryMin": 11000,
+      "salaryMax": 16000,
+      "salaryCurrency": "PLN",
+      "salaryPeriod": "month",
+      "salaryKind": "gross",
+      "publicationStatus": "published",
+      "publishedAt": "2026-11-20T09:00:00.000Z",
+      "expiryAt": "2027-01-20T23:59:59.000Z",
+      "verificationStatus": "unverified"
+    }
+  ],
+  "people": [
+    {
+      "id": "e1-candidate-a1",
+      "role": "candidate",
+      "name": "Kandydat 1",
+      "headline": "Zgłoszenie testowe E1",
+      "bio": "",
+      "location": "Polska",
+      "cv": "Przykład mojej pracy dotyczy obszaru: planowanie dostaw. Zrobiłem demonstrację rozwiązania na własnych danych. Nie zostało włączone do pracy zespołu. Projekt miał ograniczony zakres i trwał kilka iteracji. Część początkowych pomysłów odłożyliśmy. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "exampleScore": 81,
+      "exampleSummary": ""
+    },
+    {
+      "id": "e1-candidate-a2",
+      "role": "candidate",
+      "name": "Kandydat 2",
+      "headline": "Zgłoszenie testowe E1",
+      "bio": "",
+      "location": "Polska",
+      "cv": "Przykład mojej pracy dotyczy obszaru: dokumenty operacyjne. Zrobiłem demonstrację rozwiązania na własnych danych. Nie zostało włączone do pracy zespołu. Najpierw sprawdziliśmy mały fragment zadania. Dopiero później zdecydowaliśmy, co rozwijać. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "exampleScore": 82,
+      "exampleSummary": ""
+    },
+    {
+      "id": "e1-candidate-a3",
+      "role": "candidate",
+      "name": "Kandydat 3",
+      "headline": "Zgłoszenie testowe E1",
+      "bio": "",
+      "location": "Polska",
+      "cv": "Przykład mojej pracy dotyczy obszaru: kontrola dokumentacji. Zmieniłem konkretny krok procesu z właścicielem operacji. Sprawdziliśmy czas pracy przed zmianą i po niej. Pracowaliśmy w kilkuosobowym zespole, równolegle z bieżącymi zadaniami operacyjnymi. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "exampleScore": 81,
+      "exampleSummary": ""
+    },
+    {
+      "id": "e1-candidate-a4",
+      "role": "candidate",
+      "name": "Kandydat 4",
+      "headline": "Zgłoszenie testowe E1",
+      "bio": "",
+      "location": "Polska",
+      "cv": "Przykład mojej pracy dotyczy obszaru: obsługa zgłoszeń. Zmieniłem konkretny krok procesu z właścicielem operacji. Sprawdziliśmy czas pracy przed zmianą i po niej. Najpierw sprawdziliśmy mały fragment zadania. Dopiero później zdecydowaliśmy, co rozwijać. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "exampleScore": 83,
+      "exampleSummary": ""
+    },
+    {
+      "id": "e1-candidate-a5",
+      "role": "candidate",
+      "name": "Kandydat 5",
+      "headline": "Zgłoszenie testowe E1",
+      "bio": "",
+      "location": "Polska",
+      "cv": "Przykład mojej pracy dotyczy obszaru: katalog produktów. Zmieniłem konkretny krok procesu z właścicielem operacji. Sprawdziliśmy czas pracy przed zmianą i po niej. Najpierw sprawdziliśmy mały fragment zadania. Dopiero później zdecydowaliśmy, co rozwijać. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "exampleScore": 81,
+      "exampleSummary": ""
+    },
+    {
+      "id": "e1-candidate-a6",
+      "role": "candidate",
+      "name": "Kandydat 6",
+      "headline": "Zgłoszenie testowe E1",
+      "bio": "",
+      "location": "Polska",
+      "cv": "Przykład mojej pracy dotyczy obszaru: dokumenty operacyjne. Zrobiłem demonstrację rozwiązania na własnych danych. Nie zostało włączone do pracy zespołu. Projekt miał ograniczony zakres i trwał kilka iteracji. Część początkowych pomysłów odłożyliśmy. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "exampleScore": 82,
+      "exampleSummary": ""
+    },
+    {
+      "id": "e1-candidate-b1",
+      "role": "candidate",
+      "name": "Kandydat 1",
+      "headline": "Zgłoszenie testowe E1",
+      "bio": "",
+      "location": "Polska",
+      "cv": "Przykład mojej pracy dotyczy obszaru: obsługa zgłoszeń. Prowadziłem obserwacje procesu, rozmowy z użytkownikami i wdrożenie w jednym zespole. Uzgodniliśmy pomiar użycia. Projekt miał ograniczony zakres i trwał kilka iteracji. Część początkowych pomysłów odłożyliśmy. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "exampleScore": 80,
+      "exampleSummary": ""
+    },
+    {
+      "id": "e1-candidate-b2",
+      "role": "candidate",
+      "name": "Kandydat 2",
+      "headline": "Zgłoszenie testowe E1",
+      "bio": "",
+      "location": "Polska",
+      "cv": "Przykład mojej pracy dotyczy obszaru: wiedza zespołu. Uczestniczyłem w warsztatach i tworzyłem przykładowe prompty. Nie sprawdzaliśmy późniejszego użycia. Projekt miał ograniczony zakres i trwał kilka iteracji. Część początkowych pomysłów odłożyliśmy. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "exampleScore": 80,
+      "exampleSummary": ""
+    },
+    {
+      "id": "e1-candidate-b3",
+      "role": "candidate",
+      "name": "Kandydat 3",
+      "headline": "Zgłoszenie testowe E1",
+      "bio": "",
+      "location": "Polska",
+      "cv": "Przykład mojej pracy dotyczy obszaru: planowanie dostaw. Wprowadziłem zmianę w pracy zespołu i sprawdzałem, jak ludzie z niej korzystają. Wybór modelu należał do inżyniera. Projekt miał ograniczony zakres i trwał kilka iteracji. Część początkowych pomysłów odłożyliśmy. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "exampleScore": 81,
+      "exampleSummary": ""
+    },
+    {
+      "id": "e1-candidate-b4",
+      "role": "candidate",
+      "name": "Kandydat 4",
+      "headline": "Zgłoszenie testowe E1",
+      "bio": "",
+      "location": "Polska",
+      "cv": "Przykład mojej pracy dotyczy obszaru: obsługa zgłoszeń. Prowadziłem obserwacje procesu, rozmowy z użytkownikami i wdrożenie w jednym zespole. Uzgodniliśmy pomiar użycia. Pracowaliśmy w kilkuosobowym zespole, równolegle z bieżącymi zadaniami operacyjnymi. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "exampleScore": 81,
+      "exampleSummary": ""
+    },
+    {
+      "id": "e1-candidate-b5",
+      "role": "candidate",
+      "name": "Kandydat 5",
+      "headline": "Zgłoszenie testowe E1",
+      "bio": "",
+      "location": "Polska",
+      "cv": "Przykład mojej pracy dotyczy obszaru: wiedza zespołu. Prowadziłem obserwacje procesu, rozmowy z użytkownikami i wdrożenie w jednym zespole. Uzgodniliśmy pomiar użycia. Pracowaliśmy w kilkuosobowym zespole, równolegle z bieżącymi zadaniami operacyjnymi. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "exampleScore": 81,
+      "exampleSummary": ""
+    },
+    {
+      "id": "e1-candidate-b6",
+      "role": "candidate",
+      "name": "Kandydat 6",
+      "headline": "Zgłoszenie testowe E1",
+      "bio": "",
+      "location": "Polska",
+      "cv": "Przykład mojej pracy dotyczy obszaru: dokumenty operacyjne. Pisałem instrukcje do prototypu. Decyzja o zmianie procesu i pomiar adopcji były po stronie managera. Najpierw sprawdziliśmy mały fragment zadania. Dopiero później zdecydowaliśmy, co rozwijać. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "exampleScore": 83,
+      "exampleSummary": ""
+    }
+  ],
+  "applications": [
+    {
+      "id": "e1-application-a1",
+      "candidateId": "e1-candidate-a1",
+      "jobId": "20000000-0000-4000-8000-000000000004",
+      "companyId": "10000000-0000-4000-8000-000000000001",
+      "jobTitle": "AI Operations Specialist",
+      "candidateName": "Kandydat 1",
+      "cv": "Przykład mojej pracy dotyczy obszaru: planowanie dostaw. Zrobiłem demonstrację rozwiązania na własnych danych. Nie zostało włączone do pracy zespołu. Projekt miał ograniczony zakres i trwał kilka iteracji. Część początkowych pomysłów odłożyliśmy. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "answer": "Chodzi o projekt z obszaru: planowanie dostaw. Zrobiłem demonstrację rozwiązania na własnych danych. Nie zostało włączone do pracy zespołu. Mogę omówić przykład i rolę pozostałych osób. Chcę znać pierwszy projekt oraz dostęp do danych. Zakres wdrożenia był szerszy niż moja praca. Materiały i termin rozpoczęcia musimy uzgodnić.",
+      "sourceNotes": "Źródło: app-037445 (syntetyczne dane case'u DoRoboty.ai)",
+      "generatedAnswer": "",
+      "score": 81,
+      "summary": "",
+      "stage": "submitted",
+      "events": [
+        {
+          "stage": "submitted",
+          "at": "2026-11-25T09:00:00.000Z",
+          "note": ""
+        }
+      ],
+      "implementationCard": {
+        "problem": "Projekt dotyczył obszaru planowania dostaw (szczegółowy problem biznesowy: brak informacji).",
+        "ownWork": "Przygotował slajdy koncepcji, przykładowe prompty oraz przeprowadził demonstrację rozwiązania na własnych danych (zakres całego wdrożenia był szerszy niż jego praca).",
+        "outcome": "Rozwiązanie nie zostało włączone do codziennej pracy zespołu (brak informacji o mierzalnym efekcie)."
+      }
+    },
+    {
+      "id": "e1-application-a2",
+      "candidateId": "e1-candidate-a2",
+      "jobId": "20000000-0000-4000-8000-000000000004",
+      "companyId": "10000000-0000-4000-8000-000000000001",
+      "jobTitle": "AI Operations Specialist",
+      "candidateName": "Kandydat 2",
+      "cv": "Przykład mojej pracy dotyczy obszaru: dokumenty operacyjne. Zrobiłem demonstrację rozwiązania na własnych danych. Nie zostało włączone do pracy zespołu. Najpierw sprawdziliśmy mały fragment zadania. Dopiero później zdecydowaliśmy, co rozwijać. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "answer": "Łączę praktyczną znajomość rozwiązań AI z pracą zespołową i orientacją na wynik w obszarze: dokumenty operacyjne. Uczestniczyłem w przygotowaniu i doskonaleniu rozwiązania, uwzględniając potrzeby użytkowników oraz ograniczenia danych. Potrafię współpracować z osobami technicznymi i biznesowymi, porządkować zadania i omawiać kolejne kroki. Znam znaczenie sprawdzania efektów i odpowiedzialności za uzgodniony zakres. Chętnie przedstawię konkretny przykład oraz sposób pracy zespołu. Interesuje mnie możliwość dalszego rozwoju i pracy przy wdrożeniu odpowiadającym rzeczywistym potrzebom organizacji. Warunki rozpoczęcia współpracy oraz dostępność materiałów projektowych chciałbym uzgodnić podczas rozmowy. Zrobiłem demonstrację rozwiązania na własnych danych. Nie zostało włączone do pracy zespołu.",
+      "sourceNotes": "Źródło: app-036669 (syntetyczne dane case'u DoRoboty.ai)",
+      "generatedAnswer": "",
+      "score": 82,
+      "summary": "",
+      "stage": "submitted",
+      "events": [
+        {
+          "stage": "submitted",
+          "at": "2026-11-25T09:00:00.000Z",
+          "note": ""
+        }
+      ],
+      "implementationCard": {
+        "problem": "Projekt dotyczył obszaru dokumentów operacyjnych (szczegółowy problem biznesowy: brak informacji).",
+        "ownWork": "Przygotował slajdy koncepcji, przykładowe prompty i demonstrację na własnych danych; materiały ma też w wersji bez nazw klientów (zakres wdrożenia był szerszy niż jego praca).",
+        "outcome": "Rozwiązanie nie zostało włączone do codziennej pracy zespołu (brak informacji o mierzalnym efekcie)."
+      }
+    },
+    {
+      "id": "e1-application-a3",
+      "candidateId": "e1-candidate-a3",
+      "jobId": "20000000-0000-4000-8000-000000000004",
+      "companyId": "10000000-0000-4000-8000-000000000001",
+      "jobTitle": "AI Operations Specialist",
+      "candidateName": "Kandydat 3",
+      "cv": "Przykład mojej pracy dotyczy obszaru: kontrola dokumentacji. Zmieniłem konkretny krok procesu z właścicielem operacji. Sprawdziliśmy czas pracy przed zmianą i po niej. Pracowaliśmy w kilkuosobowym zespole, równolegle z bieżącymi zadaniami operacyjnymi. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "answer": "Moje doświadczenie w projektach AI odpowiada zadaniom opisanym w ogłoszeniu dla obszaru: kontrola dokumentacji. Uczestniczyłem w przygotowaniu i doskonaleniu rozwiązania, uwzględniając potrzeby użytkowników oraz ograniczenia danych. Potrafię współpracować z osobami technicznymi i biznesowymi, porządkować zadania i omawiać kolejne kroki. Znam znaczenie sprawdzania efektów i odpowiedzialności za uzgodniony zakres. Chętnie przedstawię konkretny przykład oraz sposób pracy zespołu. Interesuje mnie możliwość dalszego rozwoju i pracy przy wdrożeniu odpowiadającym rzeczywistym potrzebom organizacji. Warunki rozpoczęcia współpracy oraz dostępność materiałów projektowych chciałbym uzgodnić podczas rozmowy.",
+      "sourceNotes": "Źródło: app-038070 (syntetyczne dane case'u DoRoboty.ai)",
+      "generatedAnswer": "",
+      "score": 81,
+      "summary": "",
+      "stage": "submitted",
+      "events": [
+        {
+          "stage": "submitted",
+          "at": "2026-11-25T09:00:00.000Z",
+          "note": ""
+        }
+      ],
+      "implementationCard": {
+        "problem": "Projekt dotyczył obszaru kontroli dokumentacji (szczegółowy problem biznesowy: brak informacji).",
+        "ownWork": "Zmienił konkretny krok procesu wspólnie z właścicielem operacji oraz przygotował opis zmiany, użycia i rozmów z użytkownikami (zakres wdrożenia był szerszy niż jego praca).",
+        "outcome": "Sprawdzono czas pracy przed zmianą i po niej, ale kandydat nie podał konkretnego wyniku pomiaru (brak informacji o mierzalnym efekcie)."
+      }
+    },
+    {
+      "id": "e1-application-a4",
+      "candidateId": "e1-candidate-a4",
+      "jobId": "20000000-0000-4000-8000-000000000004",
+      "companyId": "10000000-0000-4000-8000-000000000001",
+      "jobTitle": "AI Operations Specialist",
+      "candidateName": "Kandydat 4",
+      "cv": "Przykład mojej pracy dotyczy obszaru: obsługa zgłoszeń. Zmieniłem konkretny krok procesu z właścicielem operacji. Sprawdziliśmy czas pracy przed zmianą i po niej. Najpierw sprawdziliśmy mały fragment zadania. Dopiero później zdecydowaliśmy, co rozwijać. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "answer": "Chodzi o projekt z obszaru: obsługa zgłoszeń. Zmieniłem konkretny krok procesu z właścicielem operacji. Sprawdziliśmy czas pracy przed zmianą i po niej. Mogę omówić przykład i rolę pozostałych osób. Chcę znać pierwszy projekt oraz dostęp do danych. Zakres wdrożenia był szerszy niż moja praca. Materiały i termin rozpoczęcia musimy uzgodnić.",
+      "sourceNotes": "Źródło: app-036943 (syntetyczne dane case'u DoRoboty.ai)",
+      "generatedAnswer": "",
+      "score": 83,
+      "summary": "",
+      "stage": "submitted",
+      "events": [
+        {
+          "stage": "submitted",
+          "at": "2026-11-25T09:00:00.000Z",
+          "note": ""
+        }
+      ],
+      "implementationCard": {
+        "problem": "Projekt dotyczył obszaru obsługi zgłoszeń (szczegółowy problem biznesowy: brak informacji).",
+        "ownWork": "Zmienił konkretny krok procesu wspólnie z właścicielem operacji oraz przygotował opis zmiany, użycia i rozmów z użytkownikami (zakres wdrożenia był szerszy niż jego praca).",
+        "outcome": "Sprawdzono czas pracy przed zmianą i po niej, ale kandydat nie podał konkretnego wyniku pomiaru (brak informacji o mierzalnym efekcie)."
+      }
+    },
+    {
+      "id": "e1-application-a5",
+      "candidateId": "e1-candidate-a5",
+      "jobId": "20000000-0000-4000-8000-000000000004",
+      "companyId": "10000000-0000-4000-8000-000000000001",
+      "jobTitle": "AI Operations Specialist",
+      "candidateName": "Kandydat 5",
+      "cv": "Przykład mojej pracy dotyczy obszaru: katalog produktów. Zmieniłem konkretny krok procesu z właścicielem operacji. Sprawdziliśmy czas pracy przed zmianą i po niej. Najpierw sprawdziliśmy mały fragment zadania. Dopiero później zdecydowaliśmy, co rozwijać. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "answer": "Łączę praktyczną znajomość rozwiązań AI z pracą zespołową i orientacją na wynik w obszarze: katalog produktów. Uczestniczyłem w przygotowaniu i doskonaleniu rozwiązania, uwzględniając potrzeby użytkowników oraz ograniczenia danych. Potrafię współpracować z osobami technicznymi i biznesowymi, porządkować zadania i omawiać kolejne kroki. Znam znaczenie sprawdzania efektów i odpowiedzialności za uzgodniony zakres. Chętnie przedstawię konkretny przykład oraz sposób pracy zespołu. Interesuje mnie możliwość dalszego rozwoju i pracy przy wdrożeniu odpowiadającym rzeczywistym potrzebom organizacji. Warunki rozpoczęcia współpracy oraz dostępność materiałów projektowych chciałbym uzgodnić podczas rozmowy. Zmieniłem konkretny krok procesu z właścicielem operacji. Sprawdziliśmy czas pracy przed zmianą i po niej.",
+      "sourceNotes": "Źródło: app-036469 (syntetyczne dane case'u DoRoboty.ai)",
+      "generatedAnswer": "",
+      "score": 81,
+      "summary": "",
+      "stage": "submitted",
+      "events": [
+        {
+          "stage": "submitted",
+          "at": "2026-11-25T09:00:00.000Z",
+          "note": ""
+        }
+      ],
+      "implementationCard": {
+        "problem": "Projekt dotyczył obszaru katalogu produktów (szczegółowy problem biznesowy: brak informacji).",
+        "ownWork": "Zmienił konkretny krok procesu wspólnie z właścicielem operacji oraz przygotował opis zmiany, użycia i rozmów z użytkownikami (zakres wdrożenia był szerszy niż jego praca).",
+        "outcome": "Sprawdzono czas pracy przed zmianą i po niej, ale kandydat nie podał konkretnego wyniku pomiaru (brak informacji o mierzalnym efekcie)."
+      }
+    },
+    {
+      "id": "e1-application-a6",
+      "candidateId": "e1-candidate-a6",
+      "jobId": "20000000-0000-4000-8000-000000000004",
+      "companyId": "10000000-0000-4000-8000-000000000001",
+      "jobTitle": "AI Operations Specialist",
+      "candidateName": "Kandydat 6",
+      "cv": "Przykład mojej pracy dotyczy obszaru: dokumenty operacyjne. Zrobiłem demonstrację rozwiązania na własnych danych. Nie zostało włączone do pracy zespołu. Projekt miał ograniczony zakres i trwał kilka iteracji. Część początkowych pomysłów odłożyliśmy. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "answer": "W dotychczasowych projektach rozwijałem umiejętności potrzebne do wdrożeń AI, w tym w obszarze: dokumenty operacyjne. Uczestniczyłem w przygotowaniu i doskonaleniu rozwiązania, uwzględniając potrzeby użytkowników oraz ograniczenia danych. Potrafię współpracować z osobami technicznymi i biznesowymi, porządkować zadania i omawiać kolejne kroki. Znam znaczenie sprawdzania efektów i odpowiedzialności za uzgodniony zakres. Chętnie przedstawię konkretny przykład oraz sposób pracy zespołu. Interesuje mnie możliwość dalszego rozwoju i pracy przy wdrożeniu odpowiadającym rzeczywistym potrzebom organizacji. Warunki rozpoczęcia współpracy oraz dostępność materiałów projektowych chciałbym uzgodnić podczas rozmowy.",
+      "sourceNotes": "Źródło: app-038024 (syntetyczne dane case'u DoRoboty.ai)",
+      "generatedAnswer": "",
+      "score": 82,
+      "summary": "",
+      "stage": "submitted",
+      "events": [
+        {
+          "stage": "submitted",
+          "at": "2026-11-25T09:00:00.000Z",
+          "note": ""
+        }
+      ],
+      "implementationCard": {
+        "problem": "Projekt dotyczył obszaru dokumentów operacyjnych (szczegółowy problem biznesowy: brak informacji).",
+        "ownWork": "Przygotował slajdy koncepcji, przykładowe prompty oraz przeprowadził demonstrację rozwiązania na własnych danych (zakres wdrożenia był szerszy niż jego praca).",
+        "outcome": "Rozwiązanie nie zostało włączone do codziennej pracy zespołu (brak informacji o mierzalnym efekcie)."
+      }
+    },
+    {
+      "id": "e1-application-b1",
+      "candidateId": "e1-candidate-b1",
+      "jobId": "20000000-0000-4000-8000-0000000000e1",
+      "companyId": "10000000-0000-4000-8000-000000000001",
+      "jobTitle": "AI Implementation Specialist",
+      "candidateName": "Kandydat 1",
+      "cv": "Przykład mojej pracy dotyczy obszaru: obsługa zgłoszeń. Prowadziłem obserwacje procesu, rozmowy z użytkownikami i wdrożenie w jednym zespole. Uzgodniliśmy pomiar użycia. Projekt miał ograniczony zakres i trwał kilka iteracji. Część początkowych pomysłów odłożyliśmy. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "answer": "Chodzi o projekt z obszaru: obsługa zgłoszeń. Prowadziłem obserwacje procesu, rozmowy z użytkownikami i wdrożenie w jednym zespole. Uzgodniliśmy pomiar użycia. Mogę omówić przykład i rolę pozostałych osób. Chcę znać pierwszy projekt oraz dostęp do danych. Zakres wdrożenia był szerszy niż moja praca. Materiały i termin rozpoczęcia musimy uzgodnić.",
+      "sourceNotes": "Źródło: app-035115 (syntetyczne dane case'u DoRoboty.ai)",
+      "generatedAnswer": "",
+      "score": 80,
+      "summary": "",
+      "stage": "submitted",
+      "events": [
+        {
+          "stage": "submitted",
+          "at": "2026-11-25T09:00:00.000Z",
+          "note": ""
+        }
+      ],
+      "implementationCard": {
+        "problem": "Projekt dotyczył obszaru obsługi zgłoszeń (szczegółowy problem biznesowy: brak informacji).",
+        "ownWork": "Prowadził obserwacje procesu, rozmowy z użytkownikami i wdrożenie w jednym zespole; przygotował opis zmiany procesu i użycia (zakres wdrożenia był szerszy niż jego praca).",
+        "outcome": "Rozwiązanie zostało wdrożone w jednym zespole i uzgodniono pomiar jego użycia, ale brak informacji o samym przeprowadzeniu pomiaru i jego wyniku."
+      }
+    },
+    {
+      "id": "e1-application-b2",
+      "candidateId": "e1-candidate-b2",
+      "jobId": "20000000-0000-4000-8000-0000000000e1",
+      "companyId": "10000000-0000-4000-8000-000000000001",
+      "jobTitle": "AI Implementation Specialist",
+      "candidateName": "Kandydat 2",
+      "cv": "Przykład mojej pracy dotyczy obszaru: wiedza zespołu. Uczestniczyłem w warsztatach i tworzyłem przykładowe prompty. Nie sprawdzaliśmy późniejszego użycia. Projekt miał ograniczony zakres i trwał kilka iteracji. Część początkowych pomysłów odłożyliśmy. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "answer": "Łączę praktyczną znajomość rozwiązań AI z pracą zespołową i orientacją na wynik w obszarze: wiedza zespołu. Uczestniczyłem w przygotowaniu i doskonaleniu rozwiązania, uwzględniając potrzeby użytkowników oraz ograniczenia danych. Potrafię współpracować z osobami technicznymi i biznesowymi, porządkować zadania i omawiać kolejne kroki. Znam znaczenie sprawdzania efektów i odpowiedzialności za uzgodniony zakres. Chętnie przedstawię konkretny przykład oraz sposób pracy zespołu. Interesuje mnie możliwość dalszego rozwoju i pracy przy wdrożeniu odpowiadającym rzeczywistym potrzebom organizacji. Warunki rozpoczęcia współpracy oraz dostępność materiałów projektowych chciałbym uzgodnić podczas rozmowy. Uczestniczyłem w warsztatach i tworzyłem przykładowe prompty. Nie sprawdzaliśmy późniejszego użycia.",
+      "sourceNotes": "Źródło: app-036784 (syntetyczne dane case'u DoRoboty.ai)",
+      "generatedAnswer": "",
+      "score": 80,
+      "summary": "",
+      "stage": "submitted",
+      "events": [
+        {
+          "stage": "submitted",
+          "at": "2026-11-25T09:00:00.000Z",
+          "note": ""
+        }
+      ],
+      "implementationCard": {
+        "problem": "Projekt dotyczył obszaru wiedzy zespołu (szczegółowy problem biznesowy: brak informacji).",
+        "ownWork": "Uczestniczył w warsztatach oraz przygotował slajdy koncepcji i przykładowe prompty (zakres wdrożenia był szerszy niż jego praca).",
+        "outcome": "Nie sprawdzano późniejszego użycia rozwiązania (brak informacji o wdrożeniu i mierzalnym efekcie)."
+      }
+    },
+    {
+      "id": "e1-application-b3",
+      "candidateId": "e1-candidate-b3",
+      "jobId": "20000000-0000-4000-8000-0000000000e1",
+      "companyId": "10000000-0000-4000-8000-000000000001",
+      "jobTitle": "AI Implementation Specialist",
+      "candidateName": "Kandydat 3",
+      "cv": "Przykład mojej pracy dotyczy obszaru: planowanie dostaw. Wprowadziłem zmianę w pracy zespołu i sprawdzałem, jak ludzie z niej korzystają. Wybór modelu należał do inżyniera. Projekt miał ograniczony zakres i trwał kilka iteracji. Część początkowych pomysłów odłożyliśmy. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "answer": "Moje doświadczenie w projektach AI odpowiada zadaniom opisanym w ogłoszeniu dla obszaru: planowanie dostaw. Uczestniczyłem w przygotowaniu i doskonaleniu rozwiązania, uwzględniając potrzeby użytkowników oraz ograniczenia danych. Potrafię współpracować z osobami technicznymi i biznesowymi, porządkować zadania i omawiać kolejne kroki. Znam znaczenie sprawdzania efektów i odpowiedzialności za uzgodniony zakres. Chętnie przedstawię konkretny przykład oraz sposób pracy zespołu. Interesuje mnie możliwość dalszego rozwoju i pracy przy wdrożeniu odpowiadającym rzeczywistym potrzebom organizacji. Warunki rozpoczęcia współpracy oraz dostępność materiałów projektowych chciałbym uzgodnić podczas rozmowy.",
+      "sourceNotes": "Źródło: app-036265 (syntetyczne dane case'u DoRoboty.ai)",
+      "generatedAnswer": "",
+      "score": 81,
+      "summary": "",
+      "stage": "submitted",
+      "events": [
+        {
+          "stage": "submitted",
+          "at": "2026-11-25T09:00:00.000Z",
+          "note": ""
+        }
+      ],
+      "implementationCard": {
+        "problem": "Projekt dotyczył obszaru planowania dostaw (szczegółowy problem biznesowy: brak informacji).",
+        "ownWork": "Wprowadził zmianę w pracy zespołu, sprawdzał jej użycie i opisał zmianę; wybór modelu należał do inżyniera (zakres wdrożenia był szerszy niż jego praca).",
+        "outcome": "Wprowadzono zmianę w pracy zespołu i sprawdzano, jak ludzie z niej korzystają, ale brak informacji o konkretnych wynikach tego sprawdzenia."
+      }
+    },
+    {
+      "id": "e1-application-b4",
+      "candidateId": "e1-candidate-b4",
+      "jobId": "20000000-0000-4000-8000-0000000000e1",
+      "companyId": "10000000-0000-4000-8000-000000000001",
+      "jobTitle": "AI Implementation Specialist",
+      "candidateName": "Kandydat 4",
+      "cv": "Przykład mojej pracy dotyczy obszaru: obsługa zgłoszeń. Prowadziłem obserwacje procesu, rozmowy z użytkownikami i wdrożenie w jednym zespole. Uzgodniliśmy pomiar użycia. Pracowaliśmy w kilkuosobowym zespole, równolegle z bieżącymi zadaniami operacyjnymi. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "answer": "W dotychczasowych projektach rozwijałem umiejętności potrzebne do wdrożeń AI, w tym w obszarze: obsługa zgłoszeń. Uczestniczyłem w przygotowaniu i doskonaleniu rozwiązania, uwzględniając potrzeby użytkowników oraz ograniczenia danych. Potrafię współpracować z osobami technicznymi i biznesowymi, porządkować zadania i omawiać kolejne kroki. Znam znaczenie sprawdzania efektów i odpowiedzialności za uzgodniony zakres. Chętnie przedstawię konkretny przykład oraz sposób pracy zespołu. Interesuje mnie możliwość dalszego rozwoju i pracy przy wdrożeniu odpowiadającym rzeczywistym potrzebom organizacji. Warunki rozpoczęcia współpracy oraz dostępność materiałów projektowych chciałbym uzgodnić podczas rozmowy.",
+      "sourceNotes": "Źródło: app-037827 (syntetyczne dane case'u DoRoboty.ai)",
+      "generatedAnswer": "",
+      "score": 81,
+      "summary": "",
+      "stage": "submitted",
+      "events": [
+        {
+          "stage": "submitted",
+          "at": "2026-11-25T09:00:00.000Z",
+          "note": ""
+        }
+      ],
+      "implementationCard": {
+        "problem": "Projekt dotyczył obszaru obsługi zgłoszeń (szczegółowy problem biznesowy: brak informacji).",
+        "ownWork": "Prowadził obserwacje procesu, rozmowy z użytkownikami i wdrożenie w jednym zespole; przygotował opis zmiany procesu i użycia (zakres wdrożenia był szerszy niż jego praca).",
+        "outcome": "Rozwiązanie zostało wdrożone w jednym zespole i uzgodniono pomiar jego użycia, ale brak informacji o samym przeprowadzeniu pomiaru i jego wyniku."
+      }
+    },
+    {
+      "id": "e1-application-b5",
+      "candidateId": "e1-candidate-b5",
+      "jobId": "20000000-0000-4000-8000-0000000000e1",
+      "companyId": "10000000-0000-4000-8000-000000000001",
+      "jobTitle": "AI Implementation Specialist",
+      "candidateName": "Kandydat 5",
+      "cv": "Przykład mojej pracy dotyczy obszaru: wiedza zespołu. Prowadziłem obserwacje procesu, rozmowy z użytkownikami i wdrożenie w jednym zespole. Uzgodniliśmy pomiar użycia. Pracowaliśmy w kilkuosobowym zespole, równolegle z bieżącymi zadaniami operacyjnymi. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "answer": "Chodzi o projekt z obszaru: wiedza zespołu. Prowadziłem obserwacje procesu, rozmowy z użytkownikami i wdrożenie w jednym zespole. Uzgodniliśmy pomiar użycia. Mogę omówić przykład i rolę pozostałych osób. Chcę znać pierwszy projekt oraz dostęp do danych. Zakres wdrożenia był szerszy niż moja praca. Materiały i termin rozpoczęcia musimy uzgodnić.",
+      "sourceNotes": "Źródło: app-036712 (syntetyczne dane case'u DoRoboty.ai)",
+      "generatedAnswer": "",
+      "score": 81,
+      "summary": "",
+      "stage": "submitted",
+      "events": [
+        {
+          "stage": "submitted",
+          "at": "2026-11-25T09:00:00.000Z",
+          "note": ""
+        }
+      ],
+      "implementationCard": {
+        "problem": "Projekt dotyczył obszaru wiedzy zespołu (szczegółowy problem biznesowy: brak informacji).",
+        "ownWork": "Prowadził obserwacje procesu, rozmowy z użytkownikami i wdrożenie w jednym zespole; przygotował opis zmiany procesu i użycia (zakres wdrożenia był szerszy niż jego praca).",
+        "outcome": "Rozwiązanie zostało wdrożone w jednym zespole i uzgodniono pomiar jego użycia, ale brak informacji o samym przeprowadzeniu pomiaru i jego wyniku."
+      }
+    },
+    {
+      "id": "e1-application-b6",
+      "candidateId": "e1-candidate-b6",
+      "jobId": "20000000-0000-4000-8000-0000000000e1",
+      "companyId": "10000000-0000-4000-8000-000000000001",
+      "jobTitle": "AI Implementation Specialist",
+      "candidateName": "Kandydat 6",
+      "cv": "Przykład mojej pracy dotyczy obszaru: dokumenty operacyjne. Pisałem instrukcje do prototypu. Decyzja o zmianie procesu i pomiar adopcji były po stronie managera. Najpierw sprawdziliśmy mały fragment zadania. Dopiero później zdecydowaliśmy, co rozwijać. Mogę wyjaśnić swój zakres oraz pracę pozostałych osób. Nie wszystkie materiały można opublikować.",
+      "answer": "Moje doświadczenie w projektach AI odpowiada zadaniom opisanym w ogłoszeniu dla obszaru: dokumenty operacyjne. Uczestniczyłem w przygotowaniu i doskonaleniu rozwiązania, uwzględniając potrzeby użytkowników oraz ograniczenia danych. Potrafię współpracować z osobami technicznymi i biznesowymi, porządkować zadania i omawiać kolejne kroki. Znam znaczenie sprawdzania efektów i odpowiedzialności za uzgodniony zakres. Chętnie przedstawię konkretny przykład oraz sposób pracy zespołu. Interesuje mnie możliwość dalszego rozwoju i pracy przy wdrożeniu odpowiadającym rzeczywistym potrzebom organizacji. Warunki rozpoczęcia współpracy oraz dostępność materiałów projektowych chciałbym uzgodnić podczas rozmowy. Pisałem instrukcje do prototypu. Decyzja o zmianie procesu i pomiar adopcji były po stronie managera.",
+      "sourceNotes": "Źródło: app-035298 (syntetyczne dane case'u DoRoboty.ai)",
+      "generatedAnswer": "",
+      "score": 83,
+      "summary": "",
+      "stage": "submitted",
+      "events": [
+        {
+          "stage": "submitted",
+          "at": "2026-11-25T09:00:00.000Z",
+          "note": ""
+        }
+      ],
+      "implementationCard": {
+        "problem": "Projekt dotyczył obszaru dokumentów operacyjnych (szczegółowy problem biznesowy: brak informacji).",
+        "ownWork": "Pisał instrukcje do prototypu, przygotował slajdy i przykładowe prompty; decyzja o zmianie procesu i pomiar adopcji należały do managera (zakres wdrożenia był szerszy niż jego praca).",
+        "outcome": "Pomiar adopcji leżał po stronie managera, ale brak informacji o samym przeprowadzeniu pomiaru i jego wyniku."
+      }
+    }
+  ]
+}

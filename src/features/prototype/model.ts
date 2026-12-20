@@ -1,6 +1,7 @@
 import { z } from "zod";
 import marketplace from "./data/marketplace.json" with { type: "json" };
 import people from "./data/people.json" with { type: "json" };
+import e1Scenario from "./data/e1-scenario.json" with { type: "json" };
 import type { JobWithCompany } from "@/features/jobs/types";
 
 const id = z
@@ -118,11 +119,28 @@ const applicationSchema = z.object({
   score: z.number().int().min(0).max(100),
   summary: text,
   stage: z.enum(stages),
+  // E1 study: structured implementation card written by a human (concierge), not generated.
+  implementationCard: z
+    .object({ problem: text.min(1), ownWork: text.min(1), outcome: text.min(1) })
+    .optional(),
   events: z
     .array(z.object({ stage: z.enum(stages), at: z.iso.datetime(), note: text }))
     .min(1)
     .max(30),
 });
+export const SHORTLIST_SIZE = 3;
+const shortlistSchema = z.object({
+  id,
+  jobId: id,
+  companyId: id,
+  personId: id,
+  withCards: z.boolean(),
+  submittedAt: z.iso.datetime(),
+  picks: z
+    .array(z.object({ applicationId: id, reason: z.string().trim().min(3).max(400) }))
+    .length(SHORTLIST_SIZE),
+});
+const studySchema = z.object({ cardJobId: id.nullable() });
 const draftSchema = z.object({
   candidateId: id,
   jobId: id,
@@ -140,6 +158,8 @@ export const stateSchema = z
     applications: z.array(applicationSchema).max(2000),
     saved: z.array(z.object({ candidateId: id, jobId: id })).max(5000),
     drafts: z.array(draftSchema).max(1000),
+    study: studySchema.default({ cardJobId: null }),
+    shortlists: z.array(shortlistSchema).max(500).default([]),
   })
   .superRefine((s, ctx) => {
     const problem = (message: string) => ctx.addIssue({ code: "custom", message });
@@ -184,6 +204,11 @@ export const stateSchema = z
         if (after.at < before.at) problem("Invalid event order");
       }
     }
+    if (s.study.cardJobId !== null && !jobs.has(s.study.cardJobId)) problem("Unknown study job");
+    const applicationIds = new Set(s.applications.map((x) => x.id));
+    for (const list of s.shortlists)
+      if (!jobs.has(list.jobId) || !list.picks.every((x) => applicationIds.has(x.applicationId)))
+        problem("Invalid shortlist reference");
     for (const list of [s.saved, s.drafts]) {
       const pairs = new Set<string>();
       for (const item of list) {
@@ -213,7 +238,10 @@ export type Action =
   | { type: "stage"; applicationId: string; stage: Stage; note: string }
   | { type: "withdraw"; applicationId: string }
   | { type: "publish"; job: z.infer<typeof jobSchema> }
-  | { type: "company"; name: string; description: string };
+  | { type: "company"; name: string; description: string }
+  | { type: "load_study" }
+  | { type: "study_cards"; jobId: string | null }
+  | { type: "shortlist"; jobId: string; picks: { applicationId: string; reason: string }[] };
 
 export function initialState(): State {
   const state = stateSchema.parse({
@@ -224,6 +252,8 @@ export function initialState(): State {
     applications: [],
     saved: [],
     drafts: [],
+    study: { cardJobId: null },
+    shortlists: [],
   });
   const bob = state.people.find((x) => x.id === "candidate-marek")!;
   const job = state.jobs[0];
@@ -344,6 +374,64 @@ export function transition(
       if (s.jobs[index].companyId !== p.companyId) fail("Nie można zmienić tej oferty.");
       s.jobs[index] = job;
     } else s.jobs.unshift(job);
+  } else if (action.type === "load_study" || action.type === "study_cards") {
+    if (person?.role !== "operator") fail("Wybierz profil prowadzącego.");
+    if (action.type === "load_study") {
+      const scenario = e1Scenario as unknown as Pick<State, "jobs" | "people" | "applications">;
+      const replace = <T extends { id: string }>(list: T[], extra: T[]) => [
+        ...list.filter((x) => !extra.some((y) => y.id === x.id)),
+        ...extra,
+      ];
+      s.jobs = replace(s.jobs, scenario.jobs);
+      s.people = replace(s.people, scenario.people);
+      s.applications = replace(s.applications, scenario.applications);
+      const jobIds = new Set(scenario.applications.map((x) => x.jobId));
+      s.shortlists = s.shortlists.filter((x) => !jobIds.has(x.jobId));
+    } else {
+      if (action.jobId !== null && !s.jobs.some((x) => x.id === action.jobId))
+        fail("Nie znaleziono oferty.");
+      s.study.cardJobId = action.jobId;
+    }
+  } else if (action.type === "shortlist") {
+    const p = employer();
+    const job = s.jobs.find((x) => x.id === action.jobId && x.companyId === p.companyId);
+    if (!job) return fail("Wybierz ofertę własnej firmy.");
+    if (s.shortlists.some((x) => x.jobId === job.id))
+      fail("Wybór do rozmów dla tej oferty został już zapisany.");
+    const open = s.applications.filter(
+      (x) => x.jobId === job.id && (x.stage === "submitted" || x.stage === "reviewed"),
+    );
+    const ids = action.picks.map((x) => x.applicationId);
+    if (ids.length !== SHORTLIST_SIZE || new Set(ids).size !== SHORTLIST_SIZE)
+      fail(`Wybierz dokładnie ${SHORTLIST_SIZE} osoby.`);
+    if (!ids.every((id) => open.some((x) => x.id === id)))
+      fail("Można wybrać tylko zgłoszenia czekające na przegląd.");
+    const picks = action.picks.map((x) => ({
+      applicationId: x.applicationId,
+      reason: x.reason.trim(),
+    }));
+    s.shortlists.push(
+      shortlistSchema.parse({
+        id: newId,
+        jobId: job.id,
+        companyId: job.companyId,
+        personId: p.id,
+        withCards: s.study.cardJobId === job.id,
+        submittedAt: now,
+        picks,
+      }),
+    );
+    for (const application of open) {
+      if (application.stage === "submitted") {
+        application.stage = "reviewed";
+        application.events.push({ stage: "reviewed", at: now, note: "" });
+      }
+      const pick = picks.find((x) => x.applicationId === application.id);
+      if (pick) {
+        application.stage = "interview_invited";
+        application.events.push({ stage: "interview_invited", at: now, note: pick.reason });
+      }
+    }
   } else if (action.type === "company") {
     const p = employer();
     Object.assign(

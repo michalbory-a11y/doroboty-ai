@@ -1,0 +1,164 @@
+/* E1 study: shortlist (TOP 3) screen and implementation card — Poster People roles. */
+.shortlist-lead,
+.shortlist-job {
+  margin-block: 16px 24px;
+  color: var(--gui-text-muted);
+}
+.shortlist-brief {
+  margin-block: 24px;
+  padding: 24px 28px;
+}
+.shortlist-brief .shortlist-job {
+  margin-block: 0 8px;
+}
+.shortlist-list {
+  display: grid;
+  gap: 20px;
+  padding-bottom: 120px;
+}
+.shortlist-item {
+  padding: 28px;
+}
+.shortlist-item[data-selected] {
+  outline: 3px solid var(--gui-color-1);
+  outline-offset: -1px;
+}
+.shortlist-item > header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.shortlist-item h2 {
+  font-size: 26px;
+  line-height: 34px;
+}
+.shortlist-label {
+  margin-bottom: 6px;
+  font-family: var(--gui-font-ui);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.shortlist-answer {
+  max-width: 72ch;
+  line-height: 1.65;
+}
+.shortlist-cv {
+  margin-top: 14px;
+  color: var(--gui-text-muted);
+}
+.shortlist-cv summary {
+  cursor: pointer;
+  color: var(--gui-text);
+  font-weight: 600;
+}
+.shortlist-cv p {
+  max-width: 72ch;
+  margin-top: 8px;
+  line-height: 1.6;
+}
+.shortlist-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+}
+.shortlist-hint {
+  color: var(--gui-text-muted);
+  font-size: 14px;
+}
+.shortlist-reason {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+}
+.shortlist-bar {
+  position: sticky;
+  bottom: 16px;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: -96px;
+  padding: 14px 18px 14px 24px;
+  border: 1px solid var(--gui-edge);
+  border-radius: 24px;
+  background: #fff;
+}
+.implementation-card {
+  margin-bottom: 20px;
+  padding: 18px 22px;
+  border-radius: 18px;
+  background: var(--gui-color-1-transparent);
+}
+.implementation-card h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  line-height: 26px;
+}
+.implementation-card dl {
+  display: grid;
+  gap: 10px;
+}
+.implementation-card dt {
+  font-size: 13px;
+  font-weight: 700;
+}
+.implementation-card dd {
+  max-width: 72ch;
+  line-height: 1.55;
+}
+.shortlist-result {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.shortlist-result li {
+  display: flex;
+  gap: 18px;
+  padding: 22px 26px;
+}
+.shortlist-result h2 {
+  font-size: 22px;
+}
+.shortlist-result p {
+  margin-top: 6px;
+}
+.shortlist-rank {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background: var(--gui-color-1);
+  font-weight: 700;
+}
+.study-panel dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px 16px;
+  margin-block: 12px;
+}
+.study-panel .study-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-block: 12px 20px;
+}
+@media (max-width: 720px) {
+  .shortlist-item,
+  .shortlist-brief {
+    padding: 20px;
+  }
+  .shortlist-bar {
+    bottom: 8px;
+  }
+}

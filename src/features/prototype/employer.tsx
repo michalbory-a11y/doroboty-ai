@@ -12,7 +12,7 @@ import {
   seniorityLabels,
   contractLabels,
 } from "@/features/jobs/presentation";
-import { currentPerson, jobSchema } from "./model";
+import { SHORTLIST_SIZE, currentPerson, jobSchema } from "./model";
 import { usePrototype } from "./store";
 import { Field } from "./workspace";
 import { Empty, NotFound, PageTitle } from "./shell";
@@ -49,12 +49,27 @@ export function EmployerJobs() {
                     {job.publicationStatus === "published" ? "Opublikowana" : "Szkic"}
                   </p>
                 </div>
-                <Link
-                  to={`/oferty/${job.slug}`}
-                  className={buttonVariants({ variant: "outline", size: "sm" })}
-                >
-                  Zobacz ofertę
-                </Link>
+                <div className="flex flex-wrap gap-[10px]">
+                  {state.applications.filter(
+                    (x) =>
+                      x.jobId === job.id && (x.stage === "submitted" || x.stage === "reviewed"),
+                  ).length >= SHORTLIST_SIZE || state.shortlists.some((x) => x.jobId === job.id) ? (
+                    <Link
+                      to={`/app/oferty/${job.id}/wybor`}
+                      className={buttonVariants({ size: "sm" })}
+                    >
+                      {state.shortlists.some((x) => x.jobId === job.id)
+                        ? "Zobacz wybór do rozmów"
+                        : "Wybierz do rozmów"}
+                    </Link>
+                  ) : null}
+                  <Link
+                    to={`/oferty/${job.slug}`}
+                    className={buttonVariants({ variant: "outline", size: "sm" })}
+                  >
+                    Zobacz ofertę
+                  </Link>
+                </div>
               </div>
             </article>
           ))
