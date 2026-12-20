@@ -2,8 +2,8 @@
 
 Static Vite build of this prototype, published from the fork `michalbory-a11y/doroboty-ai`
 for moderated E1 sessions (recruiters choosing TOP 3 with/without the Implementation Card).
-There is no server, account system, analytics or logging: every browser keeps its own copy of the
-synthetic scenario in localStorage. Owner and incident responder: Michał Borysławski.
+There is no server, account system or logging: every browser keeps its own copy of the
+synthetic scenario in localStorage. Optional PostHog analytics is described below. Owner and incident responder: Michał Borysławski.
 
 ## Release a version
 
@@ -51,5 +51,23 @@ synthetic scenario in localStorage. Owner and incident responder: Michał Borys�
 
 ## Capacity and cost
 
-About 16 MB per first visit (mostly company logos and illustration PNGs). For 8 to 10 sessions
-this is far below the Netlify free tier; compressing images is a recommended improvement.
+About 16 MB per first visit (mostly company logos and illustration PNGs). Netlify Free is
+credit-based: 300 credits per month, 15 per production deploy, 20 per GB of bandwidth. Traffic
+from 8 to 10 sessions costs a few credits; every push to `main` costs 15. Batch small changes
+into one push and check the remaining credits before E1 sessions. Compressing images is a
+recommended improvement.
+
+## Analytics (PostHog)
+
+- Enabled only when `VITE_POSTHOG_KEY` is set in Netlify (Project configuration → Environment
+  variables, Production). Local runs, tests and participant packages send nothing.
+- Autocapture records page views and clicks; typed text is never captured, and reasons,
+  candidate answers, CVs and Implementation Cards are marked `ph-no-capture`. Session recording,
+  surveys and remote add-on scripts are off. Data goes to PostHog EU (`eu.i.posthog.com`).
+- Netlify marked the variable as secret. The key is public by design and must be inlined, so
+  `netlify.toml` sets `SECRETS_SCAN_OMIT_KEYS = "VITE_POSTHOG_KEY"`; scanning still covers
+  every other secret.
+- Tell each recruiter at the start of the session that clicks are recorded anonymously for the
+  test; the in-app privacy page says the same.
+- After deploying: open the site, click one button, and check PostHog → Activity → Live for a
+  `$pageview` and an `$autocapture` event from the production address.

@@ -5,6 +5,10 @@
 
 [build.environment]
   NODE_VERSION = "24"
+  # VITE_POSTHOG_KEY is PostHog's public, write-only project key and is inlined into the
+  # browser bundle on purpose. Exclude only this key from Netlify secret scanning; every
+  # other secret stays protected.
+  SECRETS_SCAN_OMIT_KEYS = "VITE_POSTHOG_KEY"
 
 [[headers]]
   for = "/*"

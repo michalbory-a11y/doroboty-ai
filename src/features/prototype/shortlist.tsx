@@ -21,7 +21,7 @@ export function ImplementationCard({
     ["Efekt albo czas działania", card.outcome],
   ];
   return (
-    <section className="implementation-card" aria-label="Karta Wdrożenia">
+    <section className="implementation-card ph-no-capture" aria-label="Karta Wdrożenia">
       <h3>Karta Wdrożenia</h3>
       <dl>
         {rows.map(([label, value]) => (
@@ -55,7 +55,7 @@ export function ShortlistPage() {
           {job.title} · zapisano wybór {SHORTLIST_SIZE} z {applications.length} zgłoszeń. Wybrane
           osoby mają etap „Zaproszenie na rozmowę”, pozostałe „W przeglądzie”.
         </p>
-        <ol className="shortlist-result">
+        <ol className="shortlist-result ph-no-capture">
           {saved.picks.map((pick, index) => {
             const application = state.applications.find((x) => x.id === pick.applicationId);
             return (
@@ -139,8 +139,8 @@ export function ShortlistPage() {
                 <ImplementationCard card={a.implementationCard} />
               )}
               <h3 className="shortlist-label">Odpowiedź kandydata</h3>
-              <p className="shortlist-answer">{a.answer}</p>
-              <details className="shortlist-cv">
+              <p className="shortlist-answer ph-no-capture">{a.answer}</p>
+              <details className="shortlist-cv ph-no-capture">
                 <summary>CV</summary>
                 <p>{a.cv}</p>
               </details>
@@ -164,7 +164,7 @@ export function ShortlistPage() {
                 )}
               </div>
               {selected && (
-                <label className="field shortlist-reason" htmlFor={reasonId}>
+                <label className="field shortlist-reason ph-no-capture" htmlFor={reasonId}>
                   <span>Dlaczego ta osoba? (jedno zdanie)</span>
                   <Textarea
                     id={reasonId}
